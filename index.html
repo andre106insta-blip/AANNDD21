@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AANNDD21 - Bitcoin Vanity Address Generator</title>
+    <meta name="description" content="AANNDD21 - Generate custom Bitcoin vanity addresses securely in your browser.">
+    <meta property="og:title" content="AANNDD21">
+    <meta property="og:description" content="Generate Bitcoin vanity addresses securely, offline-capable.">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <h1>AANNDD21</h1>
+        <p>Bitcoin Vanity Address Generator</p>
+    </header>
+    <div style="background: #ffdddd; color: #a00; padding: 10px; margin: 10px 0; text-align: center; font-weight: bold;">
+        ⚠ WARNING: Do NOT store private keys online. Use this tool offline for maximum security.
+    </div>
+    <main>
+        <div id="app">
+            <p>Generate your custom Bitcoin vanity address below:</p>
+            <input type="text" id="prefix" placeholder="Enter desired prefix (e.g., 1ABC)">
+            <button id="generate">Generate</button>
+            <div id="result"></div>
+        </div>
+    </main>
+    <script src="bundle.min.js"></script>
+</body>
+</html>
